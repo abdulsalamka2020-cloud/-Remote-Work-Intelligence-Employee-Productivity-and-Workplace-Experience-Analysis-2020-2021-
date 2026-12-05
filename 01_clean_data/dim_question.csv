@@ -1,0 +1,44 @@
+question_id,question_code,survey_year,theme,statement,reference_period,population,scale
+2020_LY_ENCOURAGED,ENCOURAGED,2020,Organisational support,My organisation encouraged people to work remotely,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_ENCOURAGED,ENCOURAGED,2020,Organisational support,My organisation encouraged people to work remotely,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2020_LY_PREPARED,PREPARED,2020,Organisational support,My organisation was well prepared for me to work remotely,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_PREPARED,PREPARED,2020,Organisational support,My organisation was well prepared for me to work remotely,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2020_LY_COMMON,COMMON,2020,Organisational support,It was common for people in my organisation to work remotely,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_COMMON,COMMON,2020,Organisational support,It was common for people in my organisation to work remotely,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2020_LY_PERMISSION,PERMISSION,2020,Organisational support,It was easy to get permission to work remotely,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_PERMISSION,PERMISSION,2020,Organisational support,It was easy to get permission to work remotely,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2020_LY_COLLAB,COLLAB,2020,Collaboration,I could easily collaborate with colleagues when working remotely,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_COLLAB,COLLAB,2020,Collaboration,I could easily collaborate with colleagues when working remotely,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2020_LY_RECOMMEND,RECOMMEND,2020,Recommendation,I would recommend remote working to others,2020 file: last year,Respondents who worked remotely last year,agree
+2020_L3M_RECOMMEND,RECOMMEND,2020,Recommendation,I would recommend remote working to others,2020 file: last 3 months,Respondents who worked remotely in last 3 months,agree
+2021_L6M_ENCOURAGED,ENCOURAGED,2021,Organisational support,My organisation encouraged people to work remotely,2021 file: last 6 months,All respondents,agree
+2021_L6M_PREPARED,PREPARED,2021,Organisational support,My organisation was well prepared for me to work remotely,2021 file: last 6 months,All respondents,agree
+2021_L6M_COMMON,COMMON,2021,Organisational support,It was common for people in my organisation to work remotely,2021 file: last 6 months,All respondents,agree
+2021_L6M_PERMISSION,PERMISSION,2021,Organisational support,It was easy to get permission to work remotely,2021 file: last 6 months,All respondents,agree
+2021_L6M_COLLAB,COLLAB,2021,Collaboration,I could easily collaborate with colleagues when working remotely,2021 file: last 6 months,All respondents,agree
+2021_L6M_PROMOTION,PROMOTION,2021,Career,Working remotely reduces my chances of promotion,2021 file: last 6 months,All respondents,agree
+2021_L6M_BREAKS,BREAKS,2021,Wellbeing,I take more regular breaks while working remotely,2021 file: last 6 months,All respondents,agree
+2020_NOW_FUT_ENCOURAGE,FUT_ENCOURAGE,2020,Post-COVID outlook (likelihood),My employer would encourage more remote working,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2021_NOW_FUT_ENCOURAGE,FUT_ENCOURAGE,2021,Post-COVID outlook (likelihood),My employer would encourage more remote working,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2020_NOW_FUT_CHANGES,FUT_CHANGES,2020,Post-COVID outlook (likelihood),My employer would make changes to support remote working,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2021_NOW_FUT_CHANGES,FUT_CHANGES,2021,Post-COVID outlook (likelihood),My employer would make changes to support remote working,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2020_NOW_FUT_CHOICE,FUT_CHOICE,2020,Post-COVID outlook (likelihood),I would have more choice about whether I work remotely,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2021_NOW_FUT_CHOICE,FUT_CHOICE,2021,Post-COVID outlook (likelihood),I would have more choice about whether I work remotely,Hypothetical: COVID-19 cured/eradicated,All respondents,agree
+2021_NOW_POL_SUITS,POL_SUITS,2021,Employer policy,My employer's remote working policy suits me,2021 file: current policy,All respondents,agree
+2021_NOW_POL_CHOOSE_AMT,POL_CHOOSE_AMT,2021,Employer policy,I get to choose how much work I do remotely,2021 file: current policy,All respondents,agree
+2021_NOW_POL_CHOOSE_DAYS,POL_CHOOSE_DAYS,2021,Employer policy,I choose which days I work remotely,2021 file: current policy,All respondents,agree
+2021_NOW_POL_MGR_DISCRETION,POL_MGR_DISCRETION,2021,Employer policy,My direct manager has discretion to allow or deny remote work,2021 file: current policy,All respondents,agree
+2021_NOW_POL_FEEL,POL_FEEL,2021,Employer policy,How do you feel about your employer's remote working policy?,2021 file: current policy,All respondents,pos
+2021_NOW_EMPLOYER_BENEFIT,EMPLOYER_BENEFIT,2021,Employer policy,Remote working is a positive/negative for my employer,2021 file: current,All respondents,pos
+2021_NOW_WB_FEEL_BETTER,WB_FEEL_BETTER,2021,Wellbeing,On days when I work remotely I feel better,2021 file: current,All respondents,agree
+2021_NOW_WB_MORE_ACTIVE,WB_MORE_ACTIVE,2021,Wellbeing,On days when I work remotely I am more active,2021 file: current,All respondents,agree
+2021_NOW_WB_SEE_COLLEAGUES,WB_SEE_COLLEAGUES,2021,Wellbeing,I feel better on days when I see my colleagues in person,2021 file: current,All respondents,agree
+2021_NOW_MG_DISCRETION,MG_DISCRETION,2021,Management of remote employees,I have discretion to offer or deny remote work to employees I manage,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_RETAIN,MG_RETAIN,2021,Management of remote employees,Offering remote work helps me retain employees,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_RECRUIT,MG_RECRUIT,2021,Management of remote employees,Offering remote work helps me to recruit employees,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_TEAMWORK,MG_TEAMWORK,2021,Management of remote employees,My team works well together when they work remotely,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_EASY_MANAGE,MG_EASY_MANAGE,2021,Management of remote employees,I find it easy to manage employees remotely,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_POOR_PERF,MG_POOR_PERF,2021,Management of remote employees,I find it easy to manage poor performers remotely,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_PREPARED,MG_PREPARED,2021,Management of remote employees,I feel well-prepared to manage employees remotely,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_RESULTS,MG_RESULTS,2021,Management of remote employees,Managing people remotely makes me more focused on results,2021 file: current,Managers whose staff ever work remotely,agree
+2021_NOW_MG_CONTACT,MG_CONTACT,2021,Management of remote employees,I find it easy to contact my employees when they work remotely,2021 file: current,Managers whose staff ever work remotely,agree

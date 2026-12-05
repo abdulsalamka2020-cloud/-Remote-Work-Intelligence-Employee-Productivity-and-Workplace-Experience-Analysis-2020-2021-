@@ -1,0 +1,183 @@
+survey_year,col_no,question,missing,pct_missing,distinct_values
+2020,0,Response ID,0,0,1507
+2020,1,What year were you born?,0,0,50
+2020,2,What is your gender?,0,0,3
+2020,3,Which of the following best describes your industry?,0,0,19
+2020,4,Which of the following best describes your industry? (Detailed),0,0,83
+2020,5,Which of the following best describes your current occupation?,0,0,8
+2020,6,Which of the following best describes your current occupation? (Detailed),0,0,41
+2020,7,How many people are currently employed by your organisation?,0,0,5
+2020,8,Do you manage people as part of your current occupation?,136,9,2
+2020,9,Which of the following best describes your household?,0,0,7
+2020,10,How long have you been in your current job?,0,0,3
+2020,11,Metro / Regional,0,0,2
+2020,12,"Thinking about your current job, how much of your time did you spend remote working last year?",0,0,12
+2020,13,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - My organisation encouraged people to work remotely",250,16.6,5
+2020,14,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - My organisation was well prepared for me to work remotely",250,16.6,5
+2020,15,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - It was common for people in my organisation to work remotely",250,16.6,5
+2020,16,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - It was easy to get permission to work remotely",250,16.6,5
+2020,17,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - I could easily collaborate with colleagues when working remotely",250,16.6,5
+2020,18,"Thinking about remote working last year, how strongly do you agree or disagree with the following statements? - I would recommend remote working to others",250,16.6,5
+2020,19,How much of your time would you have preferred to work remotely last year?,0,0,12
+2020,20,"Thinking about your current job, how much of your time did you spend remote working in the last 3 months?",0,0,12
+2020,21,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - My organisation encouraged people to work remotely",31,2.1,5
+2020,22,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - My organisation was well prepared for me to work remotely",31,2.1,5
+2020,23,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - It was common for people in my organisation to work remotely",31,2.1,5
+2020,24,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - It was easy to get permission to work remotely",31,2.1,5
+2020,25,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - I could easily collaborate with colleagues when working remotely",31,2.1,5
+2020,26,"Thinking about remote working in the last 3 months, how strongly do you agree or disagree with the following statements? - I would recommend remote working to others",31,2.1,5
+2020,27,How much of your time would you have preferred to work remotely in the last 3 months?,0,0,12
+2020,28,"Imagine that COVID-19 is cured or eradicated. Going forward, how much of your time would you prefer to work remotely?",136,9,12
+2020,29,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - My employer would encourage more remote working,0,0,5
+2020,30,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - My employer would make changes to support remote working,0,0,5
+2020,31,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - I would have more choice about whether I work remotely,0,0,5
+2020,32,"This question is about your productivity. Productivity means what you produce for each hour that you work. It includes the amount of work you achieve each hour, and the quality of your work each hour. Please compare your productivity when you work re",0,0,11
+2020,33,"On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? - Preparing for work and commuting",0,0,34
+2020,34,"On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? - Working",0,0,35
+2020,35,"On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? - Personal and family time",0,0,36
+2020,36,"On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? - Caring and domestic responsibilities",0,0,33
+2020,37,"On a day when you do remote work, how many hours would you spend doing the following activities? - Preparing for work and commuting",0,0,28
+2020,38,"On a day when you do remote work, how many hours would you spend doing the following activities? - Working",0,0,41
+2020,39,"On a day when you do remote work, how many hours would you spend doing the following activities? - Personal and family time",0,0,42
+2020,40,"On a day when you do remote work, how many hours would you spend doing the following activities? - Caring and domestic responsibilities",0,0,33
+2020,41,"From the following, please select the most significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; IT equipment (computer, printer, etc.) ; Difficulty collaborating r",0,0,6
+2020,42,"From the following, please select the least significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; IT equipment (computer, printer, etc.) ; Difficulty collaborating ",0,0,6
+2020,43,"From the following, please select the most significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; Cyber security ; Lack of motivation ; Lack of motivation",0,0,5
+2020,44,"From the following, please select the least significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; Cyber security ; Lack of motivation ; Lack of motivation",0,0,5
+2020,45,"From the following, please select the most significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; My organisation's software and systems ; My workspace (e.g. suitabl",0,0,6
+2020,46,"From the following, please select the least significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; My organisation's software and systems ; My workspace (e.g. suitab",0,0,6
+2020,47,"From the following, please select the most significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; Lack of remote working skills ; My living situation (e.g. location,",0,0,6
+2020,48,"From the following, please select the least significant barrier to doing your work remotely - Connectivity (internet connection) ; Feeling left out and/or isolated ; Poor management ; Lack of remote working skills ; My living situation (e.g. location",0,0,6
+2020,49,"From the following, please select the most significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; Cyber security ; Lack of motivation ; Lack of motivati",0,0,5
+2020,50,"From the following, please select the least significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; Cyber security ; Lack of motivation ; Lack of motivat",0,0,5
+2020,51,"From the following, please select the most significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; My organisation's software and systems ; My workspace ",0,0,6
+2020,52,"From the following, please select the least significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; My organisation's software and systems ; My workspace",0,0,6
+2020,53,"From the following, please select the most significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; Lack of remote working skills ; My living situation (e",0,0,6
+2020,54,"From the following, please select the least significant barrier to doing your work remotely - IT equipment (computer, printer, etc.) ; Difficulty collaborating remotely ; Caring responsibilities ; Lack of remote working skills ; My living situation (",0,0,6
+2020,55,"From the following, please select the most significant barrier to doing your work remotely - Cyber security ; Lack of motivation ; Lack of motivation ; My organisation's software and systems ; My workspace (e.g. suitable chair, lighting, noise levels",0,0,6
+2020,56,"From the following, please select the least significant barrier to doing your work remotely - Cyber security ; Lack of motivation ; Lack of motivation ; My organisation's software and systems ; My workspace (e.g. suitable chair, lighting, noise level",0,0,5
+2020,57,"From the following, please select the most significant barrier to doing your work remotely - Cyber security ; Lack of motivation ; Lack of motivation ; Lack of remote working skills ; My living situation (e.g. location, home size, who I live with) ; ",0,0,5
+2020,58,"From the following, please select the least significant barrier to doing your work remotely - Cyber security ; Lack of motivation ; Lack of motivation ; Lack of remote working skills ; My living situation (e.g. location, home size, who I live with) ;",0,0,5
+2020,59,"From the following, please select the most significant barrier to doing your work remotely - My organisation's software and systems ; My workspace (e.g. suitable chair, lighting, noise levels, facilities) ; I have tasks that can't be done remotely ; ",0,0,5
+2020,60,"From the following, please select the least significant barrier to doing your work remotely - My organisation's software and systems ; My workspace (e.g. suitable chair, lighting, noise levels, facilities) ; I have tasks that can't be done remotely ;",0,0,6
+2020,61,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; The number of hours I work ; My wor,0,0,6
+2020,62,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; The number of hours I work ; My wo,0,0,6
+2020,63,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; Managing my personal commitments ; ,0,0,6
+2020,64,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; Managing my personal commitments ;,0,0,6
+2020,65,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; My daily expenses ; My personal rel,0,0,6
+2020,66,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - Managing my family responsibilities ; My working relationships ; Preparing for work and commuting ; My daily expenses ; My personal re,0,0,6
+2020,67,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - The number of hours I work ; My work-life balance ; My on-the-job learning opportunities ; Managing my personal commitments ; My opport,0,0,6
+2020,68,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - The number of hours I work ; My work-life balance ; My on-the-job learning opportunities ; Managing my personal commitments ; My oppor,0,0,6
+2020,69,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - The number of hours I work ; My work-life balance ; My on-the-job learning opportunities ; My daily expenses ; My personal relationship,0,0,6
+2020,70,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - The number of hours I work ; My work-life balance ; My on-the-job learning opportunities ; My daily expenses ; My personal relationshi,0,0,6
+2020,71,Compare remote working to working at your employer’s workplace. Select the best aspect of remote working for you - Managing my personal commitments ; My opportunities to socialise ; My mental wellbeing ; My daily expenses ; My personal relationships ,0,0,6
+2020,72,Compare remote working to working at your employer’s workplace. Select the worst aspect of remote working for you - Managing my personal commitments ; My opportunities to socialise ; My mental wellbeing ; My daily expenses ; My personal relationships,0,0,6
+2021,0,Response ID,0,0,1512
+2021,1,What year were you born?,0,0,46
+2021,2,What is your gender?,0,0,4
+2021,3,"How long have you been in your current job? If you have more than one job, please answer all questions for your main job.",0,0,3
+2021,4,Which of the following best describes your industry?,0,0,19
+2021,5,Which of the following best describes your current occupation?,0,0,42
+2021,6,How many people are currently employed by your organisation?,0,0,5
+2021,7,Which of the following best describes your household?,0,0,7
+2021,8,Metro or Regional,0,0,2
+2021,9,"Thinking about your current job, how much of your work time did you spend working remotely in the last quarter of last year? This means October-December 2020 If you work a 5 day week, each day of remote working equals 20% of your time.",0,0,12
+2021,10,"How much of your work time would you have preferred to work remotely during the last quarter of last year? This means October-December 2020 If you work a 5 day week, each day of remote working equals 20% of your time.",0,0,12
+2021,11,"Thinking about your current job, how much of your work time have you spent working remotely this year? If you work a 5 day week, each day of remote working equals 20% of your time.",0,0,12
+2021,12,"How much of your work time would you have preferred to work remotely so far this year? If you work a 5 day week, each day of remote working equals 20% of your time.",0,0,12
+2021,13,"Imagine that COVID-19 is cured or eradicated. Going forward, how much of your work time would you prefer to work remotely? If you work a 5 day week, each day of remote working equals 20% of your time.",0,0,12
+2021,14,These questions are about the remote working arrangements in your organisation. Has your employer changed or updated their policy on remote work since COVID-19? This means since February/March 2020,0,0,2
+2021,15,"In the past 6 months, have you ever worked part of your day remotely, and part of it at your employer’s workplace?",0,0,2
+2021,16,How often do you work this way?,591,39.1,11
+2021,17,How often would you like to work this way?,591,39.1,11
+2021,18,Does your employer have a policy that workers must be at the employer’s workplace some of the time?,0,0,3
+2021,19,"How much of your work time does your employer’s policy require you to be at their workplace? If you work a 5 day week, 1 day equals 20% of your work time.",750,49.6,11
+2021,20,"Thinking about your employer’s policy on remote working, how strongly do you agree or disagree with the following statements? Please select a single response per row - My employer’s remote working policy suits me",0,0,5
+2021,21,"Thinking about your employer’s policy on remote working, how strongly do you agree or disagree with the following statements? Please select a single response per row - I get to choose how much work I do remotely",0,0,5
+2021,22,"Thinking about your employer’s policy on remote working, how strongly do you agree or disagree with the following statements? Please select a single response per row - I choose which days I work remotely",0,0,5
+2021,23,"Thinking about your employer’s policy on remote working, how strongly do you agree or disagree with the following statements? Please select a single response per row - My direct manager has discretion to allow or deny remote work",0,0,5
+2021,24,How do you feel about your employer’s remote working policy?,0,0,5
+2021,25,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - My organisation encouraged people to work remotely",0,0,5
+2021,26,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - My organisation was well prepared for me to work remotely",0,0,5
+2021,27,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - It was common for people in my organisation to work remotely",0,0,5
+2021,28,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - It was easy to get permission to work remotely",0,0,5
+2021,29,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - I could easily collaborate with colleagues when working remotely",0,0,5
+2021,30,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - Working remotely reduces my chances of promotion",0,0,5
+2021,31,"Thinking about remote working in the last 6 months, how strongly do you agree or disagree with the following statements? Please select a single response per row - I take more regular breaks while working remotely",0,0,5
+2021,32,Do you think remote working is a positive or a negative for your employer?,0,0,5
+2021,33,Who is most supportive of remote working in your organisation?,0,0,3
+2021,34,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - My employer would encourage more remote working,0,0,5
+2021,35,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - My employer would make changes to support remote working,0,0,5
+2021,36,Imagine that COVID-19 is cured or eradicated. How likely would you consider the following statements? - I would have more choice about whether I work remotely,0,0,5
+2021,37,"Think about your experience this year. On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your respon",3,0.2,27
+2021,38,"Think about your experience this year. On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your respon",3,0.2,31
+2021,39,"Think about your experience this year. On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your respon",17,1.1,26
+2021,40,"Think about your experience this year. On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your respon",5,0.3,32
+2021,41,"Think about your experience this year. On a day when you attend your employer's workplace, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your respon",12,0.8,32
+2021,42,"Think about your experience this year. On a day when you work remotely, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your responses should add to 2",24,1.6,25
+2021,43,"Think about your experience this year. On a day when you work remotely, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your responses should add to 2",3,0.2,32
+2021,44,"Think about your experience this year. On a day when you work remotely, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your responses should add to 2",18,1.2,24
+2021,45,"Think about your experience this year. On a day when you work remotely, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your responses should add to 2",7,0.5,39
+2021,46,"Think about your experience this year. On a day when you work remotely, how many hours would you spend doing the following activities? For example, a response of ‘1’ means 1 hour. A response of ‘0.5’ means half an hour. Your responses should add to 2",9,0.6,25
+2021,47,"Imagine your employer offered you the option to work remotely whenever you chose, in return for negotiating a pay cut that you both agree on. Would you be interested in negotiating?",0,0,2
+2021,48,What is the biggest pay cut you would accept? Please give your answer as a percentage.,1027,67.9,40
+2021,49,Have the following barriers to remote working improved or worsened for you over the past 6 months? - My caring responsibilities,0,0,6
+2021,50,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Connectivity (for example internet),0,0,6
+2021,51,Have the following barriers to remote working improved or worsened for you over the past 6 months? - My organisation's software and systems,0,0,6
+2021,52,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Difficulty collaborating remotely,0,0,6
+2021,53,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Poor management,0,0,6
+2021,54,Have the following barriers to remote working improved or worsened for you over the past 6 months? - IT equipment (computer or printer),0,0,6
+2021,55,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Feeling left out and/or isolated,0,0,6
+2021,56,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Extra costs,0,0,6
+2021,57,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Cyber security,0,0,6
+2021,58,Have the following barriers to remote working improved or worsened for you over the past 6 months? - I have tasks that can't be done remotely,0,0,6
+2021,59,"Have the following barriers to remote working improved or worsened for you over the past 6 months? - My workspace (e.g. suitable chair, lighting, noise levels, facilities)",0,0,6
+2021,60,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Motivation,0,0,6
+2021,61,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Management discourages remote working,0,0,6
+2021,62,"Have the following barriers to remote working improved or worsened for you over the past 6 months? - My living situation (e.g. location, home size, who I live with)",0,0,6
+2021,63,Have the following barriers to remote working improved or worsened for you over the past 6 months? - Lack of remote working skills,0,0,6
+2021,64,Have the following barriers to remote working improved or worsened for you over the past 6 months? - My health and safety when working remotely,0,0,6
+2021,65,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Interruptions ; Difficulty collaborating with remote colleagues,616,40.7,4
+2021,66,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Interruptions ; Difficulty collaborating with remote colleague,616,40.7,4
+2021,67,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Connectivity/internet issues ; Lack of appropriate work and meeting spaces ; Problems wi,616,40.7,4
+2021,68,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Connectivity/internet issues ; Lack of appropriate work and meeting spaces ; Problems w,616,40.7,4
+2021,69,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Interruptions ; Connectivity/internet issues ; Lack of appropriate work and meeting spac,616,40.7,4
+2021,70,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Interruptions ; Connectivity/internet issues ; Lack of appropriate work and meeting spa,616,40.7,4
+2021,71,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Connectivity/internet issues ; Difficulty collaborating with remote colleagues ; Difficu,616,40.7,4
+2021,72,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Connectivity/internet issues ; Difficulty collaborating with remote colleagues ; Diffic,616,40.7,4
+2021,73,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Interruptions ; Connectivity/internet issues ; Difficulty innov,616,40.7,4
+2021,74,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Interruptions ; Connectivity/internet issues ; Difficulty inno,616,40.7,4
+2021,75,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Interruptions ; Lack of appropriate work and meeting spaces ; P,616,40.7,4
+2021,76,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Interruptions ; Lack of appropriate work and meeting spaces ; ,616,40.7,4
+2021,77,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Interruptions ; Connectivity/internet issues ; Problems with audio-visual setup ; Diffic,616,40.7,4
+2021,78,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Interruptions ; Connectivity/internet issues ; Problems with audio-visual setup ; Diffi,616,40.7,4
+2021,79,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Lack of appropriate work and meeting spaces ; Difficulty innova,616,40.7,4
+2021,80,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Lack of appropriate work and meeting spaces ; Difficulty innov,616,40.7,4
+2021,81,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Connectivity/internet issues ; Lack of appropriate work and mee,616,40.7,4
+2021,82,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Connectivity/internet issues ; Lack of appropriate work and me,616,40.7,4
+2021,83,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Interruptions ; Problems with audio-visual setup ; Difficulty innovating ; Lack of priva,616,40.7,4
+2021,84,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Interruptions ; Problems with audio-visual setup ; Difficulty innovating ; Lack of priv,616,40.7,4
+2021,85,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Lack of appropriate work and meeting spaces ; Problems with audio-visual setup ; Difficu,616,40.7,4
+2021,86,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Lack of appropriate work and meeting spaces ; Problems with audio-visual setup ; Diffic,616,40.7,4
+2021,87,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Connectivity/internet issues ; Problems with audio-visual setup,616,40.7,4
+2021,88,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Connectivity/internet issues ; Problems with audio-visual setu,616,40.7,4
+2021,89,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Interruptions ; Lack of appropriate work and meeting spaces ; Difficulty collaborating w,616,40.7,4
+2021,90,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Interruptions ; Lack of appropriate work and meeting spaces ; Difficulty collaborating ,616,40.7,4
+2021,91,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the biggest barriers of working this way? - Noisy work environment ; Problems with audio-visual setup ; Difficulty collaborating wit,616,40.7,4
+2021,92,Think about when you worked at your employer’s workplace and some of your colleagues were working remotely. What were the smallest barriers of working this way? - Noisy work environment ; Problems with audio-visual setup ; Difficulty collaborating wi,616,40.7,4
+2021,93,How strongly do you agree or disagree with the following statements? - On days when I work remotely I feel better,0,0,5
+2021,94,How strongly do you agree or disagree with the following statements? - On days when I work remotely I am more active,0,0,5
+2021,95,How strongly do you agree or disagree with the following statements? - I feel better on days when I see my colleagues in person,0,0,5
+2021,96,Do you manage people as part of your current job?,0,0,2
+2021,97,Do employees you manage ever work remotely?,815,53.9,2
+2021,98,How strongly do you agree or disagree with the following statements? - I have discretion to offer or deny remote work to employees I manage,917,60.6,5
+2021,99,How strongly do you agree or disagree with the following statements? - Offering remote work helps me retain employees,917,60.6,5
+2021,100,How strongly do you agree or disagree with the following statements? - Offering remote work helps me to recruit employees,917,60.6,5
+2021,101,How strongly do you agree or disagree with the following statements? - My team works well together when they work remotely,917,60.6,5
+2021,102,How strongly do you agree or disagree with the following statements? - I find it easy to manage employees remotely (e.g. tasking and monitoring progress),917,60.6,5
+2021,103,How strongly do you agree or disagree with the following statements? - I find it easy to manage poor performers remotely,917,60.6,5
+2021,104,How strongly do you agree or disagree with the following statements? - I feel well-prepared to manage employees remotely,917,60.6,5
+2021,105,How strongly do you agree or disagree with the following statements? - Managing people remotely makes me more focused on results,917,60.6,5
+2021,106,How strongly do you agree or disagree with the following statements? - I find it easy to contact my employees when they work remotely,917,60.6,5
+2021,107,"This question is about your productivity. Productivity means what you produce for each hour that you work. It includes the amount of work you achieve each hour, and the quality of your work each hour. Please compare your productivity when you work re",0,0,11
+2021,108,"Now think about the productivity of the employees you manage. Roughly how productive are the employees you manage, each hour, when they work remotely?",815,53.9,11

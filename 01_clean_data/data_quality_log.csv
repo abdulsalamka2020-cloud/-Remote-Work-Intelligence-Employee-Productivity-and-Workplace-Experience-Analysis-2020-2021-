@@ -1,0 +1,31 @@
+dataset,step,check,records_affected,treatment
+2020,T0,Rows x columns loaded,1507,1507 rows x 73 columns
+2021,T0,Rows x columns loaded,1512,1512 rows x 109 columns
+2020,T1,Duplicate Response IDs,0,None found - no action
+2020,T1,Fully duplicated answer rows (ignoring ID),0,None found - no action
+2021,T1,Duplicate Response IDs,0,None found - no action
+2021,T1,Fully duplicated answer rows (ignoring ID),0,None found - no action
+both,T1,Response IDs shared by both files,1507,IDs 1..n restart in each file -> NOT an employee key. Built respondent_key = survey_year*10000 + response_id
+2020,T2,Cells with trailing/double spaces,2662,Trimmed and collapsed double spaces (e.g. 'Rarely or never ' -> 'Rarely or never')
+2021,T2,Cells with trailing/double spaces,0,Trimmed and collapsed double spaces (e.g. 'Rarely or never ' -> 'Rarely or never')
+2020,T3,Implausible age (<18 or >80) from birth year,3,"age set to NULL, age_group = 'Unknown / invalid' (birth year not carried into the model - privacy)"
+2020,T3,'Do you manage people' blank,136,Kept as 'Not recorded' (NOT treated as 'No'); same respondents also have blank post-COVID preference
+2021,T3,Implausible age (<18 or >80) from birth year,0,"age set to NULL, age_group = 'Unknown / invalid' (birth year not carried into the model - privacy)"
+2020,T3,Industry/occupation/org-size/household labels standardised across years,0,"2021 industry names given the same '... Services' suffix as 2020; 2021 occupation 'Group - Subgroup' split, major group kept; 'sole trader' and 'only employee' merged"
+both,T3,Combined respondents (comparable fields only),3019,"fact_respondent.csv - 3,019 rows = 1,507 + 1,512"
+both,T4,Remote-time % labels converted to numbers,6038,'Rarely or never'/'would not prefer'=0; 'Less than 10%'=5 (midpoint assumption); others use the stated %
+2020,T5,Blank 'last year' attitude answers,250,"Exactly equals respondents who answered 'Rarely or never' remote working last year (250) -> structural 'not applicable'; no Likert row created, denominator = answered only"
+2020,T5,Blank 'last 3 months' attitude answers,31,Same logic as above (last 3 months)
+2021,T5,Blank manager-statement answers,917,815 non-managers + 102 managers whose staff never work remotely -> not applicable
+2020,T6,Day-profiles (respondent x setting) failing validity rule,11,"is_valid=0: any hour <0 or >24, missing cell, or total invalid (2020: total >24; 2021: total not 24 +/-0.1). Rows kept, excluded from averages via is_valid=1 filter"
+2021,T6,Day-profiles (respondent x setting) failing validity rule,69,"is_valid=0: any hour <0 or >24, missing cell, or total invalid (2020: total >24; 2021: total not 24 +/-0.1). Rows kept, excluded from averages via is_valid=1 filter"
+2020,T6,Negative hour entries,1,Flagged invalid (is_valid=0)
+2020,T6,2020 day-profiles whose 4 activities do not total 24 h (2020 had no sleep question),2536,Expected - 2020 checked only for total <=24; sleep excluded from like-for-like comparisons
+2021,T6,2021 column order differs (Caring before Personal),0,"Activities mapped by label, not by column position"
+2020,T7,Barrier columns 55-60 (blocks 8-10) mismatched: header item list differs from values; 'most' and 'least' columns have different item sets,6,EXCLUDED from analysis; blocks 1-7 (columns 41-54) used - all 15 barrier items still appear
+2020,T7,Rows where most==least pick the SAME label in 5-item blocks,241,Header lists 'Lack of motivation' twice (label collision). Treated as one item flagged 'Lack of motivation*'; interpret with caution
+2021,T7,Blank colleague-barrier answers,616,Not asked/not applicable -> excluded from denominators (n=896 answered)
+2021,T7,'Not a barrier for me' answers,5109,Kept as its own group; NOT counted as improved/worsened and excluded from change % denominator
+2021,T8,Pay-cut % stored as fraction (0.10),485,"Converted to percent (10). Blank for the 1,027 who said 'No' to negotiating -> not applicable"
+2021,T8,Hybrid frequency blank,591,= respondents answering 'No' to part-day hybrid working -> not applicable
+2021,T8,Required-attendance % blank,750,= employers with no policy (552) or 'Unsure' (198) -> not applicable

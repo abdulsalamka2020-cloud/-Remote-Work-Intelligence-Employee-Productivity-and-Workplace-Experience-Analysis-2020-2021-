@@ -1,0 +1,11 @@
+response,score_1_5,scale
+Strongly disagree,1,agree
+Somewhat disagree,2,agree
+Neither agree nor disagree,3,agree
+Somewhat agree,4,agree
+Strongly agree,5,agree
+Strongly Negative,1,positive
+Somewhat Negative,2,positive
+Neither positive nor negative,3,positive
+Somewhat Positive,4,positive
+Strongly Positive,5,positive

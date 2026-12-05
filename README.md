@@ -229,7 +229,7 @@ Most and least significant barriers (best-worst score), barrier comparison by re
 ### Page 5. Employer policy and hybrid work (2021)
 Policy changes, hybrid frequency now and wanted, required workplace attendance, employee views of policy.
 
-![Employer policy and hybrid work](employer_policy.png)
+![Employer policy and hybrid work](/employer_policy.png)
 
 ---
 

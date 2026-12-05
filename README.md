@@ -11,7 +11,7 @@ This project turns two remote-working survey files (2020: 1,507 responses, 2021:
 
 The work followed one pipeline: **inspect the raw data, clean it in SQL (PostgreSQL), verify the cleaning, model the data, write DAX measures, validate every headline number with independent SQL queries, build five dashboard pages, and write insights and recommendations.**
 
-![Overview page of the dashboard](overview.png)
+![Overview page of the dashboard](/overview.png)
 
 > The two survey files are treated as **two separate samples**. There is no respondent-level matching, so nothing in this project claims that the same people changed their views between 2020 and 2021. Productivity is **self-reported**, not measured output.
 
@@ -91,7 +91,7 @@ Respondent profile fields, remote-working frequency and preferences, organisatio
 
 I loaded both files into PostgreSQL **unchanged, every column as TEXT** (schema `rws`, tables `raw_2020` and `raw_2021`), then profiled them with SQL before any cleaning (`03_sql/cleaning/01_data_quality_checks.sql`).
 
-![PostgreSQL tables in pgAdmin](pgadmin_tables.png)
+![PostgreSQL tables in pgAdmin](/pgadmin_tables.png)
 
 | Check | Result | Consequence |
 |---|---|---|
@@ -188,7 +188,7 @@ DIVIDE ( CALCULATE ( COUNTROWS ( rws_2021_clean ), rws_2021_clean[hybrid_pref_di
 
 Each headline measure has an independent SQL twin in `03_sql/validation/02_validation_queries.sql` (26 queries, V01-V26). I checked denominators, missing-value handling and year filters.
 
-![SQL validation: correct vs wrong denominator](validation.png)
+![SQL validation: correct vs wrong denominator](/validation.png)
 
 Example (V09): for "my organisation encouraged remote working" (2020, last year) the correct base is the **1,257** people who were asked: 611 agree = **48.6%**. Dividing by all 1,507 respondents would give 40.5%, wrongly counting the 250 never-remote respondents as disagreeing. The dashboard uses the correct base.
 
@@ -209,22 +209,22 @@ Filters on every page: survey year, industry, occupation group (organisation siz
 ### Page 1. Overview
 Total respondents, respondents by survey year, remote-working participation, preference distribution, industry and occupation distribution.
 
-![Overview](overview.png)
+![Overview](/overview.png)
 
 ### Page 2. Preferences
 Reported vs preferred remote time by reference period, direction of preference (more, same, less), strong preferences (half or more vs none), Metro vs Regional, industry and organisation-size breakdowns.
 
-![Preferences](preferences.png)
+![Preferences](/preferences.png)
 
 ### Page 3. Productivity and employee experience
 Self-reported productivity, organisational support, collaboration, remote-working satisfaction indicators, work-life balance, time allocation.
 
-![Productivity and employee experience](03_productivity.png)
+![Productivity and employee experience](/productivity.png)
 
 ### Page 4. Barriers
 Most and least significant barriers (best-worst score), barrier comparison by respondent characteristic, 2021 barrier improvement or deterioration.
 
-![Barriers](barriers.png)
+![Barriers](/barriers.png)
 
 ### Page 5. Employer policy and hybrid work (2021)
 Policy changes, hybrid frequency now and wanted, required workplace attendance, employee views of policy.

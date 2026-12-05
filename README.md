@@ -214,7 +214,7 @@ Total respondents, respondents by survey year, remote-working participation, pre
 ### Page 2. Preferences
 Reported vs preferred remote time by reference period, direction of preference (more, same, less), strong preferences (half or more vs none), Metro vs Regional, industry and organisation-size breakdowns.
 
-![Preferences](/preferences.png)
+![Preferences](/preferiences.png)
 
 ### Page 3. Productivity and employee experience
 Self-reported productivity, organisational support, collaboration, remote-working satisfaction indicators, work-life balance, time allocation.
